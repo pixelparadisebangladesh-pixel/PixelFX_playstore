@@ -5,7 +5,7 @@ permalink: /privacy-policy/
 
 # PixelFX Privacy Policy
 
-Last updated: June 15, 2026
+Last updated: June 18, 2026
 
 PixelFX is an Android app by PixelParadiseBangladesh for controlling local LED lighting from microphone audio, playback audio, screen color sampling, WLED devices, HyperHDR Adalight USB devices, and optional ADB/scrcpy capture.
 
@@ -19,12 +19,12 @@ PixelFX processes the following data only when you use the related feature:
 - Screen and playback streams from the bundled scrcpy server when you enable Wireless debugging and choose scrcpy ADB capture.
 - Local network addresses for user-configured WLED devices.
 - USB device metadata and permission state for HyperHDR Adalight devices.
-- ADB pairing port, ADB TCP port, and pairing status for Wireless debugging setup.
+- ADB pairing port, pairing code, ADB TCP port, and pairing status for Wireless debugging setup.
 - App settings, saved device addresses, LED layout settings, effect settings, and consent acknowledgements.
 
 ## Local Processing
 
-PixelFX processes microphone audio, playback audio, screen frames, scrcpy streams, USB details, local network addresses, and ADB pairing data on your device. PixelFX does not upload captured audio or screen content to PixelParadiseBangladesh servers.
+PixelFX processes microphone audio, playback audio, screen frames, scrcpy streams, USB details, local network addresses, and ADB pairing data on your device. ADB pairing codes are used only to pair with your own device through Android Wireless debugging. PixelFX does not upload captured audio, screen content, or ADB pairing codes to PixelParadiseBangladesh servers.
 
 ## Local Device Communication
 
@@ -44,6 +44,7 @@ PixelFX does not sell personal data. PixelFX does not share captured microphone 
 
 ## Contact
 
-For privacy questions, contact PixelParadiseBangladesh through the public page:
+For privacy questions, contact PixelParadiseBangladesh through the following channels:
 
-https://www.facebook.com/pixelparadisebangladesh
+- Email: pixelparadisebangladesh@gmail.com
+- Public Page: https://www.facebook.com/pixelparadisebangladesh
